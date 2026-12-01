@@ -1,3 +1,5 @@
+[← Hunt Write-Ups](https://lydian11.github.io/huntwriteups)
+
 <sub>Published on November 13th, 2026</sub>
 
 # Solving Galactic Puzzle Hunt (2026)
