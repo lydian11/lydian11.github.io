@@ -155,7 +155,7 @@ My last match was against Eric Rios's Mega Garchomp Z Mega Raichu team. I had pr
 
 And with that, my run at Recife Regional wrapped-up. Unfortunately my resistance was so bad that I bubbled out of top 64 and went back home with no points, I can blame some of that on luck, but I also did identify key mistakes that I hope to improve on going forward. I think the Mega Delphox team was a wonderful call for this tournament, given how many StarChu players I faced, at least two of which specifically told me that they hadn't prepared against Delphox going into the tournament.
 
-Still, despite my subpar finish, I had an absolute blast here at Recife, getting to play Pokémon at an in-person event for the first time was a magical experience and it was extremely fun. I also got to play a cup on Sunday and top cut it, which was also a very fun experience! And even though there wasn't a formal stream, getting to watch some of the top cut games before the cup on Sunday was very exciting.
+Still, despite my subpar finish, I had an absolute blast here at Recife, getting to play Pokémon at an in-person event for the first time was a magical experience and it was extremely fun. I also got to play a cup on Sunday and top cut it, which was also a very fun experience! And even though there wasn't a formal stream saved anywhere, they did have a set up to share highlight games within the venue, so getting to watch some of the top cut games before the cup on Sunday was very exciting.
 
 ## Conclusion
 
