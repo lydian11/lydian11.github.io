@@ -1,3 +1,5 @@
+[← Hunt Write-Ups](https://lydian11.github.io/huntwriteups)
+
 <sub>Published on January 30th, 2026</sub>
 
 # Solving MIT Mystery Hunt (2026)
