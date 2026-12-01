@@ -1,3 +1,5 @@
+[← Hunt Write-Ups](https://lydian11.github.io/huntwriteups)
+
 <sub>Published on September 25th, 2025</sub>
 
 # Solving Galactic Puzzle Hunt (2025)
