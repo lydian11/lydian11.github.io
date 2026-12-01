@@ -8,7 +8,7 @@
 
 I originally didn't write anything for this event, but after writing a tournament report for LAIC, I thought I'd write something retroactively for this tournament as well, to help document my first official experience as well! I'll try to keep this a bit shorter, though!
 
-I was really unsure what to expect going into this tournament, my previous results had been a day 2 on Smogon VGC Major and top 64 in Latam in the first GC of the 2027 season, but I was worried how much harder the regional experience would be in comparison. Ultimately though, my goal was just to enjoy the day and be comfortable knowing I'm doing my best! I had some nerves going in, naturally, but I think they never took over during the games proper, which was very helpful!
+I was really unsure what to expect going into this tournament, my previous results had been a day 2 on Smogon VGC Major and top 64 in Latin America in the first GC of the 2027 season, but I was worried how much harder the regional experience would be in comparison. Ultimately though, my goal was just to enjoy the day and be comfortable knowing I'm doing my best! I had some nerves going in, naturally, but I think they never took over during the games proper, which was very helpful!
 
 ## Teambuilding Process
 
